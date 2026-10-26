@@ -1,0 +1,12 @@
+# Cocola Motor Works - Apache example
+# Copy these rules into the site's .htaccess only if Apache is serving this site.
+# The site is a static page; no rewrite rule is required for index.html.
+
+Options -Indexes
+DirectoryIndex index.html
+
+<IfModule mod_headers.c>
+    <FilesMatch "\\.(mp4)$">
+        Header set Accept-Ranges bytes
+    </FilesMatch>
+</IfModule>

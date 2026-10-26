@@ -1,0 +1,861 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cocola Motor Works | Coming Soon</title>
+    <meta name="description" content="Cocola Motor Works is shaping the future of electric mobility, from two-wheelers and three-wheelers to electric cars and commercial trucks.">
+    <meta name="theme-color" content="#071C38">
+
+    <!-- Elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --orange: #F47721;
+            --orange-light: #FF9B50;
+            --blue: #1686E8;
+            --blue-light: #50B7FF;
+            --navy: #071C38;
+            --navy-light: #0B2D56;
+            --white: #FFFFFF;
+            --muted: #64758B;
+            --border: #DFE8F2;
+            --light: #F3F7FC;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', Arial, Helvetica, sans-serif;
+            color: var(--navy);
+            background: var(--white);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            text-rendering: optimizeLegibility;
+        }
+
+        /* VIDEO BANNER */
+
+        .video-banner {
+            width: 100%;
+            overflow: hidden;
+            background: var(--navy);
+            line-height: 0;
+        }
+
+        .video-banner video {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+            object-fit: contain;
+            background: var(--navy);
+        }
+
+        /* BRAND COLOUR STRIP */
+
+        .brand-accent {
+            height: 5px;
+            background: linear-gradient(
+                90deg,
+                var(--orange) 0%,
+                var(--orange-light) 32%,
+                var(--blue) 68%,
+                var(--blue-light) 100%
+            );
+        }
+
+        /* INTRODUCTION */
+
+        .intro-section {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            padding: 85px 24px 72px;
+            text-align: center;
+            background:
+                radial-gradient(
+                    ellipse at 10% 10%,
+                    rgba(22, 134, 232, 0.09),
+                    transparent 36%
+                ),
+                radial-gradient(
+                    ellipse at 90% 90%,
+                    rgba(244, 119, 33, 0.08),
+                    transparent 32%
+                ),
+                #FFFFFF;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 24px;
+            color: var(--blue);
+            font-family: 'Manrope', sans-serif;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 2.6px;
+            line-height: 1.6;
+            text-transform: uppercase;
+        }
+
+        .eyebrow::before {
+            content: "";
+            width: 27px;
+            height: 3px;
+            flex-shrink: 0;
+            border-radius: 5px;
+            background: var(--orange);
+        }
+
+        .intro-section h1 {
+            color: var(--navy);
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(38px, 5.2vw, 68px);
+            font-weight: 800;
+            letter-spacing: -2.6px;
+            line-height: 1.12;
+        }
+
+        .intro-section h1 .orange {
+            color: var(--orange);
+        }
+
+        .title-underline {
+            width: 82px;
+            height: 5px;
+            margin: 27px auto 24px;
+            border-radius: 10px;
+            background: linear-gradient(
+                90deg,
+                var(--orange) 0 45%,
+                var(--blue) 45% 100%
+            );
+        }
+
+        .intro-text {
+            max-width: 740px;
+            margin: 0 auto;
+            color: #53677F;
+            font-size: 16px;
+            font-weight: 400;
+            line-height: 1.9;
+            letter-spacing: 0.05px;
+        }
+
+        .intro-tagline {
+            margin-top: 27px;
+            color: var(--navy);
+            font-family: 'Manrope', sans-serif;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+            line-height: 1.9;
+            text-transform: uppercase;
+        }
+
+        .separator {
+            color: var(--orange);
+            padding: 0 5px;
+        }
+
+        /* VEHICLE SECTION */
+
+        .vehicle-section {
+            padding: 72px 24px 85px;
+            background: var(--light);
+        }
+
+        .section-heading {
+            margin-bottom: 42px;
+            text-align: center;
+        }
+
+        .section-kicker {
+            display: block;
+            margin-bottom: 14px;
+            color: var(--orange);
+            font-family: 'Manrope', sans-serif;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2.6px;
+            line-height: 1.7;
+            text-transform: uppercase;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(29px, 3.4vw, 42px);
+            font-weight: 800;
+            letter-spacing: -1.4px;
+            line-height: 1.25;
+        }
+
+        .section-heading h2 span {
+            color: var(--blue);
+        }
+
+        .section-description {
+            max-width: 590px;
+            margin: 16px auto 0;
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 1.85;
+        }
+
+        .vehicle-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+            max-width: 1160px;
+            margin: 0 auto;
+        }
+
+        .vehicle-card {
+            position: relative;
+            min-width: 0;
+            overflow: hidden;
+            padding: 29px 22px;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: var(--white);
+            box-shadow: 0 8px 28px rgba(7, 28, 56, 0.045);
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+        }
+
+        .vehicle-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(
+                90deg,
+                var(--orange),
+                var(--blue)
+            );
+            transform: scaleX(0.25);
+            transform-origin: left;
+            transition: transform 0.25s ease;
+        }
+
+        .vehicle-card:hover {
+            transform: translateY(-6px);
+            border-color: #BCD9F5;
+            box-shadow: 0 18px 42px rgba(7, 28, 56, 0.10);
+        }
+
+        .vehicle-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .vehicle-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 58px;
+            height: 58px;
+            margin-bottom: 24px;
+            border: 1px solid #DCEBFA;
+            border-radius: 15px;
+            color: var(--blue);
+            background: linear-gradient(145deg, #F0F8FF, #E2F1FF);
+        }
+
+        .vehicle-icon svg {
+            width: 30px;
+            height: 30px;
+            stroke: currentColor;
+        }
+
+        .vehicle-index {
+            display: block;
+            margin-bottom: 9px;
+            color: var(--orange);
+            font-family: 'Manrope', sans-serif;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.3px;
+            line-height: 1.6;
+        }
+
+        .vehicle-card h3 {
+            margin-bottom: 11px;
+            color: var(--navy);
+            font-family: 'Manrope', sans-serif;
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: -0.45px;
+            line-height: 1.45;
+        }
+
+        .vehicle-card p {
+            color: var(--muted);
+            font-size: 13px;
+            font-weight: 400;
+            line-height: 1.8;
+        }
+
+        .card-line {
+            width: 34px;
+            height: 3px;
+            margin-top: 22px;
+            border-radius: 5px;
+            background: var(--orange);
+        }
+
+        /* FUTURE STATEMENT */
+
+        .future-section {
+            position: relative;
+            overflow: hidden;
+            padding: 78px 24px 82px;
+            text-align: center;
+            color: var(--white);
+            background:
+                radial-gradient(
+                    ellipse at 8% 100%,
+                    rgba(22, 134, 232, 0.20),
+                    transparent 40%
+                ),
+                radial-gradient(
+                    ellipse at 95% 0%,
+                    rgba(244, 119, 33, 0.15),
+                    transparent 35%
+                ),
+                var(--navy);
+        }
+
+        .future-kicker {
+            display: block;
+            margin-bottom: 20px;
+            color: var(--orange-light);
+            font-family: 'Manrope', sans-serif;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 3.5px;
+            line-height: 1.7;
+            text-transform: uppercase;
+        }
+
+        .future-section h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(32px, 4.3vw, 52px);
+            font-weight: 800;
+            letter-spacing: -1.7px;
+            line-height: 1.25;
+        }
+
+        .future-section h2 span {
+            color: var(--orange);
+        }
+
+        .future-section p {
+            max-width: 690px;
+            margin: 22px auto 0;
+            color: #C9D9EC;
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 1.9;
+        }
+
+        .future-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            margin-top: 32px;
+            padding: 13px 22px;
+            border: 1px solid rgba(255, 255, 255, 0.20);
+            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.055);
+            color: var(--white);
+            font-family: 'Manrope', sans-serif;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.6px;
+            line-height: 1.6;
+            text-transform: uppercase;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            flex-shrink: 0;
+            border-radius: 50%;
+            background: var(--orange);
+            box-shadow: 0 0 12px rgba(244, 119, 33, 0.65);
+        }
+
+        /* FOOTER */
+
+        .site-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 25px 6%;
+            color: #AFC2D9;
+            background: #041326;
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.7;
+        }
+
+        .footer-brand {
+            color: var(--white);
+            font-family: 'Manrope', sans-serif;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1.8px;
+        }
+
+        .footer-brand span {
+            color: var(--orange);
+        }
+
+        .footer-right {
+            text-align: right;
+        }
+
+        /* TABLET */
+
+        @media (max-width: 900px) {
+            .vehicle-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                max-width: 650px;
+                gap: 16px;
+            }
+
+            .vehicle-section {
+                padding: 60px 22px 68px;
+            }
+
+            .vehicle-card {
+                padding: 26px 22px;
+            }
+
+            .intro-section {
+                padding: 68px 22px 60px;
+            }
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 480px) {
+            .brand-accent {
+                height: 4px;
+            }
+
+            .intro-section {
+                padding: 46px 19px 42px;
+            }
+
+            .eyebrow {
+                gap: 8px;
+                margin-bottom: 18px;
+                font-size: 10px;
+                letter-spacing: 1.8px;
+            }
+
+            .eyebrow::before {
+                width: 18px;
+            }
+
+            .intro-section h1 {
+                font-size: clamp(31px, 9vw, 42px);
+                letter-spacing: -1.4px;
+                line-height: 1.16;
+            }
+
+            .title-underline {
+                width: 62px;
+                height: 4px;
+                margin: 21px auto 19px;
+            }
+
+            .intro-text {
+                font-size: 13px;
+                line-height: 1.9;
+            }
+
+            .intro-tagline {
+                margin-top: 21px;
+                font-size: 9px;
+                letter-spacing: 0.9px;
+                line-height: 2;
+            }
+
+            .vehicle-section {
+                padding: 47px 15px 52px;
+            }
+
+            .section-heading {
+                margin-bottom: 29px;
+            }
+
+            .section-kicker {
+                font-size: 9px;
+                letter-spacing: 1.8px;
+            }
+
+            .section-heading h2 {
+                font-size: 27px;
+                letter-spacing: -0.9px;
+            }
+
+            .section-description {
+                margin-top: 12px;
+                font-size: 12px;
+            }
+
+            .vehicle-grid {
+                gap: 12px;
+            }
+
+            .vehicle-card {
+                padding: 19px 13px 20px;
+                border-radius: 13px;
+            }
+
+            .vehicle-icon {
+                width: 46px;
+                height: 46px;
+                margin-bottom: 18px;
+                border-radius: 12px;
+            }
+
+            .vehicle-icon svg {
+                width: 24px;
+                height: 24px;
+            }
+
+            .vehicle-index {
+                font-size: 8px;
+                letter-spacing: 0.8px;
+            }
+
+            .vehicle-card h3 {
+                font-size: 14px;
+                letter-spacing: -0.25px;
+            }
+
+            .vehicle-card p {
+                font-size: 11px;
+                line-height: 1.7;
+            }
+
+            .card-line {
+                width: 26px;
+                margin-top: 16px;
+            }
+
+            .future-section {
+                padding: 51px 19px 55px;
+            }
+
+            .future-kicker {
+                font-size: 9px;
+                letter-spacing: 2.2px;
+            }
+
+            .future-section h2 {
+                font-size: 29px;
+                letter-spacing: -0.9px;
+            }
+
+            .future-section p {
+                margin-top: 17px;
+                font-size: 12px;
+                line-height: 1.9;
+            }
+
+            .future-badge {
+                gap: 9px;
+                margin-top: 24px;
+                padding: 11px 15px;
+                font-size: 9px;
+                letter-spacing: 0.8px;
+            }
+
+            .site-footer {
+                flex-direction: column;
+                gap: 9px;
+                padding: 21px 15px;
+                text-align: center;
+            }
+
+            .footer-right {
+                text-align: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- CMW VIDEO BANNER -->
+    <header class="video-banner">
+        <video
+            autoplay
+            muted
+            playsinline
+            preload="auto"
+            aria-label="Cocola Motor Works brand video"
+        >
+            <source src="assets/videos/motors-banner.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+    </header>
+
+    <div class="brand-accent"></div>
+
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section class="intro-section">
+
+            <div class="eyebrow">
+                Introducing Cocola Motor Works
+            </div>
+
+            <h1>
+                ONE FUTURE.<br>
+                EVERY <span class="orange">JOURNEY.</span>
+            </h1>
+
+            <div class="title-underline"></div>
+
+            <p class="intro-text">
+                The way we move is changing. From two wheels to three.
+                From cars to commercial trucks. Different roads.
+                Different journeys. One powerful direction. Electric.
+            </p>
+
+            <div class="intro-tagline">
+                Innovation
+                <span class="separator">&middot;</span>
+                Performance
+                <span class="separator">&middot;</span>
+                Electric Mobility
+            </div>
+
+        </section>
+
+        <!-- VEHICLE CATEGORIES -->
+        <section class="vehicle-section">
+
+            <div class="section-heading">
+                <span class="section-kicker">
+                    Designed for What's Next
+                </span>
+
+                <h2>
+                    A New Era of <span>Mobility.</span>
+                </h2>
+
+                <p class="section-description">
+                    Different needs. Different journeys.
+                    A shared vision for the future of electric mobility.
+                </p>
+            </div>
+
+            <div class="vehicle-grid">
+
+                <!-- EV TWO WHEELER -->
+                <article class="vehicle-card">
+
+                    <div class="vehicle-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="1.7"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+                            <circle cx="5.5" cy="17.5" r="3.5"/>
+                            <circle cx="18.5" cy="17.5" r="3.5"/>
+                            <path d="M5.5 17.5 9 10h4l5.5 7.5"/>
+                            <path d="M9 10l4 7.5H5.5"/>
+                            <path d="M9 10 7.5 7H5"/>
+                            <path d="M13 10h3"/>
+                        </svg>
+                    </div>
+
+                    <span class="vehicle-index">01 / URBAN</span>
+
+                    <h3>EV 2-Wheeler</h3>
+
+                    <p>
+                        Smart electric mobility for everyday journeys.
+                    </p>
+
+                    <div class="card-line"></div>
+                </article>
+
+                <!-- EV THREE WHEELER -->
+                <article class="vehicle-card">
+
+                    <div class="vehicle-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="1.7"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+                            <circle cx="5" cy="18" r="2.5"/>
+                            <circle cx="12" cy="18" r="2.5"/>
+                            <circle cx="19" cy="18" r="2.5"/>
+                            <path d="M3 15.5V12h5l2-5h5l3 5h3v3.5"/>
+                            <path d="M10 7h5"/>
+                            <path d="M8 12h10"/>
+                        </svg>
+                    </div>
+
+                    <span class="vehicle-index">02 / VERSATILE</span>
+
+                    <h3>EV 3-Wheeler</h3>
+
+                    <p>
+                        Practical electric mobility for a changing world.
+                    </p>
+
+                    <div class="card-line"></div>
+                </article>
+
+                <!-- ELECTRIC CAR -->
+                <article class="vehicle-card">
+
+                    <div class="vehicle-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="1.7"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+                            <path d="M3 14l2-5h14l2 5v5h-2v-2H5v2H3z"/>
+                            <path d="M5 9l2-4h10l2 4"/>
+                            <path d="M5 14h14"/>
+                            <circle cx="7" cy="14" r="1"/>
+                            <circle cx="17" cy="14" r="1"/>
+                        </svg>
+                    </div>
+
+                    <span class="vehicle-index">03 / PERSONAL</span>
+
+                    <h3>Electric Car</h3>
+
+                    <p>
+                        A new perspective on comfort and innovation.
+                    </p>
+
+                    <div class="card-line"></div>
+                </article>
+
+                <!-- ELECTRIC TRUCK -->
+                <article class="vehicle-card">
+
+                    <div class="vehicle-icon">
+                        <svg viewBox="0 0 24 24"
+                             fill="none"
+                             stroke-width="1.7"
+                             stroke-linecap="round"
+                             stroke-linejoin="round"
+                             aria-hidden="true">
+                            <path d="M2 6h12v11H2z"/>
+                            <path d="M14 10h4l4 4v3h-8z"/>
+                            <circle cx="6" cy="18" r="2"/>
+                            <circle cx="18" cy="18" r="2"/>
+                            <path d="M17 10v4h5"/>
+                        </svg>
+                    </div>
+
+                    <span class="vehicle-index">04 / COMMERCIAL</span>
+
+                    <h3>Electric Truck</h3>
+
+                    <p>
+                        Moving commercial transport towards tomorrow.
+                    </p>
+
+                    <div class="card-line"></div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- BRAND STATEMENT -->
+        <section class="future-section">
+
+            <span class="future-kicker">
+                The Journey Starts Here
+            </span>
+
+            <h2>
+                The Future Is <span>Electric.</span>
+            </h2>
+
+            <p>
+                We are bringing together technology, performance
+                and cleaner mobility to shape what comes next.
+                A new journey is about to begin.
+            </p>
+
+            <div class="future-badge">
+                <span class="status-dot"></span>
+                The Future Is Charging
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-brand">
+            COCOLA <span>MOTOR WORKS</span>
+        </div>
+
+        <div class="footer-right">
+            &copy; 2026 Cocola Motor Works. All Rights Reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
