@@ -17,3 +17,7 @@
 - The HTML references the video using a relative path, so the project can be deployed in a domain root or subdirectory.
 - Video autoplay generally requires the video to be muted. The page already sets `muted` and `playsinline`.
 - If the video does not load, check file permissions, the exact filename, MIME type (`video/mp4`), and browser developer tools.
+
+---
+
+**A note on this documentation:** The technical work and experience behind these notes are mine. Some wording and the way I have organized the material have had AI assistance, mainly to make the writing clearer and save time. The examples, decisions and work described are not AI-generated. I check what I publish and stand behind it.
