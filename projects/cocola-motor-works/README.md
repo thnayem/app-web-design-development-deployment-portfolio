@@ -1,8 +1,10 @@
 # Project Case Study: Cocola Motor Works
 
+**Project website:** [https://cocolamotors.com](https://cocolamotors.com)
+
 ## Overview
 
-A static coming-soon landing page for Cocola Motor Works, built with HTML5 and custom CSS. This project folder contains the page source, locally hosted video banner, deployment example, and practical design, testing, release, and maintenance documentation.
+A website project for Cocola Motor Works, represented in this repository by a static landing page built with HTML5 and custom CSS. This project folder contains the page source, locally hosted video banner, deployment example, and practical design, testing, release, and maintenance documentation.
 
 ## Project scope
 
