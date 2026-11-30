@@ -1,43 +1,34 @@
 # App, Web Design, Development & Deployment Portfolio
 
-A practical website delivery portfolio featuring a client-approved static website project, frontend implementation notes, hosting deployment guidance, validation checklists, and ongoing maintenance practices.
+A collection of selected website design, frontend development, deployment, and maintenance projects. Each project is documented separately with its source files, assets, implementation notes, and practical delivery guidance.
 
-This repository demonstrates a complete small-website workflow: understanding the page scope, implementing a responsive interface, organizing assets, preparing a hosting release, validating the deployment, and documenting handover.
+## Projects
 
-## Featured project
+### [Cocola Motor Works — Coming Soon Website](projects/cocola-motor-works/README.md)
 
-### Cocola Motor Works — Coming Soon Website
+A branded static landing page built with HTML5 and custom CSS. The project includes a locally hosted MP4 banner, responsive page sections, Apache / cPanel deployment examples, and supporting testing and operations documentation.
 
-A branded static landing page built with semantic HTML and custom CSS, featuring a full-width video banner, responsive content sections, brand styling, and a lightweight hosting footprint.
-
-- **Project type:** Static business landing page
-- **Frontend:** HTML5, CSS3
-- **Media:** Locally hosted MP4 banner
-- **Hosting target:** Apache / cPanel-compatible shared hosting
-- **Deployment model:** File-based deployment to a web document root
-- **JavaScript framework:** None required for the current page
-
-See [the project case study](projects/cocola-motor-works/README.md) for scope, implementation decisions, validation points, and limitations.
+**Technology:** HTML5, CSS3, responsive layout, locally hosted video, Apache-compatible hosting.
 
 ## Repository structure
 
 ```text
 .
-├── index.html
-├── assets/
-│   └── videos/
-│       └── motors-banner.mp4
-├── deployment/
-│   └── apache-rewrite-rules.example
-├── documentation/
-│   ├── deployment-guide.md
-│   ├── implementation-and-operations-demo.md
-│   ├── design-and-development.md
-│   ├── responsive-testing-checklist.md
-│   ├── website-launch-checklist.md
-│   └── website-maintenance.md
 ├── projects/
 │   └── cocola-motor-works/
+│       ├── index.html
+│       ├── assets/
+│       │   └── videos/
+│       │       └── motors-banner.mp4
+│       ├── deployment/
+│       │   └── apache-rewrite-rules.example
+│       ├── documentation/
+│       │   ├── deployment-guide.md
+│       │   ├── design-and-development.md
+│       │   ├── implementation-and-operations-demo.md
+│       │   ├── responsive-testing-checklist.md
+│       │   ├── website-launch-checklist.md
+│       │   └── website-maintenance.md
 │       └── README.md
 ├── .github/
 │   └── repository-security-policy.json
@@ -45,55 +36,20 @@ See [the project case study](projects/cocola-motor-works/README.md) for scope, i
 └── README.md
 ```
 
-## Run locally
+## Working with a project
 
-No build step or package installation is required.
+Open the relevant project folder and follow its README for scope, source files, documentation, and local testing instructions. Project-specific documentation and assets are kept together to avoid mixing deliverables between projects.
 
-1. Clone or download the repository.
-2. Open the project directory in a terminal.
-3. Start a local static web server, for example:
+## Publication and security boundaries
 
-   ```bash
-   python -m http.server 8000
-   ```
+This portfolio must not contain passwords, access tokens, private keys, hosting credentials, customer records, private server addresses, internal network configurations, production backups, or unpublished business information.
 
-4. Visit `http://localhost:8000` in a browser.
+The security policy JSON in `.github/` is documentation only. It does not automatically configure GitHub permissions, branch protection, rulesets, or account security.
 
-Opening `index.html` directly may work, but using a local HTTP server gives a more representative test of media and relative asset paths.
+## Ownership and reuse
 
-## Delivery workflow covered
-
-1. Confirm requirements, page content, brand assets, and approval scope.
-2. Implement the page structure, styling, and responsive behavior.
-3. Organize and optimize local assets.
-4. Test layout, links, media loading, accessibility basics, and browser behavior.
-5. Prepare the hosting document root and release backup.
-6. Deploy the approved files to Apache / cPanel hosting.
-7. Validate HTTPS, redirects, page rendering, and media requests.
-8. Record the release, rollback method, ownership, and handover notes.
-
-## Documentation
-
-| Document | Purpose |
-|---|---|
-| [Project case study](projects/cocola-motor-works/README.md) | Project scope, approach, deliverables, and limitations |
-| [Design and development](documentation/design-and-development.md) | HTML/CSS structure, responsive design, accessibility, and performance practices |
-| [Responsive testing checklist](documentation/responsive-testing-checklist.md) | Practical viewport and browser checks |
-| [Deployment guide](documentation/deployment-guide.md) | Apache / cPanel upload and validation |
-| [Implementation and operations demo](documentation/implementation-and-operations-demo.md) | Release flow, troubleshooting, rollback, and handover |
-| [Website launch checklist](documentation/website-launch-checklist.md) | Pre-release and post-release checks |
-| [Website maintenance](documentation/website-maintenance.md) | Routine updates, backups, security, and operational ownership |
-
-## Security and publication boundaries
-
-This is a public-facing portfolio repository. It must not contain hosting credentials, private keys, API tokens, customer records, internal network details, private server addresses, production backups, or unpublished business information.
-
-The included security policy JSON is documentation only. It does not automatically configure GitHub permissions, branch protection, rulesets, or account security.
-
-## Project ownership and reuse
-
-The Cocola Motor Works name, logo/brand elements, and supplied media remain subject to their respective rights and permissions. Unless a separate license is added by the rights holder, do not assume that brand assets or project materials are licensed for reuse. Contact the repository owner before reusing project-specific material.
+Project names, brand elements, and supplied media remain subject to their respective rights and permissions. Unless a separate license is explicitly provided by the rights holder, do not assume project-specific materials are licensed for reuse. Contact the repository owner before reusing them.
 
 ## Authorship and AI assistance
 
-The implementation decisions, technical work, practical testing, and project context are represented by the repository owner. AI assistance has been used in a limited editorial role to improve wording and organize documentation. It is not presented as a substitute for implementation, testing, or professional responsibility. Claims are intentionally limited to what the repository can demonstrate.
+The repository owner is responsible for the project context, implementation decisions, technical work, and validation represented here. AI assistance has been used in a limited editorial role to improve wording and organize documentation. It is not presented as a substitute for implementation, testing, or professional responsibility. Claims are limited to what the repository can demonstrate.

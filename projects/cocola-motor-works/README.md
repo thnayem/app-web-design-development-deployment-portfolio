@@ -2,7 +2,7 @@
 
 ## Overview
 
-A static coming-soon landing page for Cocola Motor Works, built with HTML and custom CSS. The repository includes the page source, a locally hosted video banner, and practical deployment and operations documentation.
+A static coming-soon landing page for Cocola Motor Works, built with HTML5 and custom CSS. This project folder contains the page source, locally hosted video banner, deployment example, and practical design, testing, release, and maintenance documentation.
 
 ## Project scope
 
@@ -10,7 +10,7 @@ A static coming-soon landing page for Cocola Motor Works, built with HTML and cu
 - Use a full-width video banner as the main visual element.
 - Apply a consistent color palette and typography.
 - Keep the implementation lightweight and static.
-- Prepare deployment guidance for Apache / cPanel hosting.
+- Prepare deployment guidance for Apache / cPanel-compatible hosting.
 
 ## Implementation
 
@@ -24,6 +24,18 @@ A static coming-soon landing page for Cocola Motor Works, built with HTML and cu
 | Hosting target | Apache-compatible static hosting |
 | Runtime dependencies | No frontend framework or backend service |
 
+## Project files
+
+- [Website source](index.html)
+- [Video banner](assets/videos/motors-banner.mp4)
+- [Apache configuration example](deployment/apache-rewrite-rules.example)
+- [Deployment guide](documentation/deployment-guide.md)
+- [Design and development notes](documentation/design-and-development.md)
+- [Implementation and operations demo](documentation/implementation-and-operations-demo.md)
+- [Responsive testing checklist](documentation/responsive-testing-checklist.md)
+- [Website launch checklist](documentation/website-launch-checklist.md)
+- [Website maintenance guide](documentation/website-maintenance.md)
+
 ## Delivery approach
 
 1. Review the page scope and approved brand materials.
@@ -32,16 +44,19 @@ A static coming-soon landing page for Cocola Motor Works, built with HTML and cu
 4. Prepare hosting and Apache notes.
 5. Document browser checks, release validation, rollback, and handover.
 
-## Repository evidence
+## Local preview
 
-- `index.html` contains the page implementation.
-- `assets/videos/motors-banner.mp4` contains the local banner asset.
-- `deployment/` contains an optional Apache example.
-- `documentation/` contains deployment, testing, launch, and maintenance guidance.
+No build step or package installation is required. From this project directory, run:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000` in a browser. The page references the video through a project-relative path, so keep the `assets/` directory alongside `index.html`.
 
 ## Validation points
 
-The release should be checked at mobile, tablet, and desktop widths. Verify media loading, relative paths, HTTPS behavior, page metadata, keyboard focus, and browser console/network errors. See the [responsive testing checklist](../../documentation/responsive-testing-checklist.md).
+Check mobile, tablet, and desktop widths. Verify media loading, relative paths, HTTPS behavior, page metadata, keyboard focus, and browser console/network errors. Use the [responsive testing checklist](documentation/responsive-testing-checklist.md).
 
 ## Limitations
 
