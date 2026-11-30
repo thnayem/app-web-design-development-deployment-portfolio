@@ -1,10 +1,12 @@
-# Cocola Motor Works - Apache example
-# Copy these rules into the site's .htaccess only if Apache is serving this site.
-# The site is a static page; no rewrite rule is required for index.html.
+# Optional Apache configuration example for this static website.
+# Review existing hosting rules before applying any changes.
+# No rewrite rule is required simply to serve index.html.
 
 Options -Indexes
 DirectoryIndex index.html
 
+# Enable only if mod_headers is available and range requests are required
+# for the hosted MP4 media file.
 <IfModule mod_headers.c>
     <FilesMatch "\\.(mp4)$">
         Header set Accept-Ranges bytes
