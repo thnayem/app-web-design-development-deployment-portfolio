@@ -1,10 +1,18 @@
-# App, Web Design, Development & Deployment Portfolio
+# Application & Web Design, Development and Deployment Portfolio
 
-A collection of selected website design, frontend development, deployment, and maintenance projects. Each project is documented separately with its source files, assets, implementation notes, and practical delivery guidance.
+A collection of selected application and web projects covering software development, website design, frontend and backend implementation, deployment, hosting, and ongoing maintenance. Each project is documented separately with its source code, assets, technical notes, and practical delivery guidance.
+
+This portfolio is intended to showcase work across both **application development** and **web development**. Projects are added as their documentation and shareable materials are ready.
 
 ## Projects
 
-### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
+### Application Projects
+
+Application development projects, including software tools and application-based solutions, will be documented in this section as they are added.
+
+### Web Projects
+
+#### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
 
 **Project website:** [https://cocolamotors.com](https://cocolamotors.com)
 
@@ -40,7 +48,7 @@ A branded website project for Cocola Motor Works. The repository includes the st
 
 ## Working with a project
 
-Open the relevant project folder and follow its README for scope, source files, documentation, and local testing instructions. Project-specific documentation and assets are kept together to avoid mixing deliverables between projects.
+Open the relevant project folder and follow its README for scope, source files, documentation, and local testing instructions. Application and web projects should keep their source, assets, and project-specific documentation organized separately.
 
 ## Publication and security boundaries
 
