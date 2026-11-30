@@ -4,11 +4,13 @@ A collection of selected website design, frontend development, deployment, and m
 
 ## Projects
 
-### [Cocola Motor Works — Coming Soon Website](projects/cocola-motor-works/README.md)
+### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
 
-A branded static landing page built with HTML5 and custom CSS. The project includes a locally hosted MP4 banner, responsive page sections, Apache / cPanel deployment examples, and supporting testing and operations documentation.
+**Project website:** [https://cocolamotors.com](https://cocolamotors.com)
 
-**Technology:** HTML5, CSS3, responsive layout, locally hosted video, Apache-compatible hosting.
+A branded website project for Cocola Motor Works. The repository includes the static landing-page source, locally hosted MP4 banner, responsive page sections, Apache / cPanel deployment examples, and supporting design, testing, and website-operations documentation.
+
+**Technology:** HTML5, CSS3, responsive layout, locally hosted video, Apache, cPanel-compatible hosting.
 
 ## Repository structure
 
