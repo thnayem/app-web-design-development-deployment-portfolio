@@ -1,24 +1,24 @@
 # Application & Web Design, Development and Deployment Portfolio
 
-A collection of selected application and web projects covering software development, website design, frontend and backend implementation, deployment, hosting, and ongoing maintenance. Each project is documented separately with its source code, assets, technical notes, and practical delivery guidance.
+A collection of personal-interest projects covering application development, website design, frontend and backend implementation, deployment, hosting, and maintenance.
 
-This portfolio is intended to showcase work across both **application development** and **web development**. Projects are added as their documentation and shareable materials are ready.
+**A note about this portfolio:** I work on these projects out of personal interest and as a hobby in my spare time. Application and web development are not my core professional expertise or primary career specialization. I share selected experiments and projects here to explore ideas, learn, and document what I build. This repository should not be read as a claim of professional specialization in software or web development.
 
 ## Projects
 
-### Application Projects
+### Personal Application Projects
 
-Application development projects, including software tools and application-based solutions, will be documented in this section as they are added.
+Application development projects and small software experiments will be documented in this section as they are added. These are personal learning and hobby projects, not a representation of my primary professional role.
 
-### Web Projects
+### Personal Web Projects
 
 #### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
 
 **Project website:** [https://cocolamotors.com](https://cocolamotors.com)
 
-A branded website project for Cocola Motor Works. The repository includes the static landing-page source, locally hosted MP4 banner, responsive page sections, Apache / cPanel deployment examples, and supporting design, testing, and website-operations documentation.
+A personal web project for exploring website presentation, page structure, responsive layouts, and deployment workflows. The repository includes the static landing-page source, locally hosted MP4 banner, Apache / cPanel deployment examples, and supporting design, testing, and website-operations documentation.
 
-**Technology:** HTML5, CSS3, responsive layout, locally hosted video, Apache, cPanel-compatible hosting.
+**Technology used:** HTML5, CSS3, responsive layout, locally hosted video, Apache, cPanel-compatible hosting.
 
 ## Repository structure
 
