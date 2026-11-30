@@ -1,4 +1,4 @@
-# Web Design, Development & Deployment Portfolio
+# App, Web Design, Development & Deployment Portfolio
 
 A practical website delivery portfolio featuring a client-approved static website project, frontend implementation notes, hosting deployment guidance, validation checklists, and ongoing maintenance practices.
 
