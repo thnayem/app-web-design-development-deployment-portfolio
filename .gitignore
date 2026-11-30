@@ -9,9 +9,44 @@ Desktop.ini
 *.log
 *.tmp
 *.bak
+*.old
+*.orig
 *.swp
+*.dump
 
-# Local environment files
+# Local environment files and secrets
 .env
 .env.*
 !.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+*_credentials.*
+*credentials*
+*password*
+*secret*
+*token*
+
+# Local databases, backups and deployment artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+*.backup
+*.zip
+*.7z
+*.rar
+
+# Local dependency/build output
+node_modules/
+vendor/
+dist/
+build/
