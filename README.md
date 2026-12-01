@@ -12,6 +12,13 @@ Application development projects and small software experiments will be document
 
 ### Personal Web Projects
 
+#### [Personal Portfolio Website & Online CV](projects/personal-portfolio-website/README.md)
+
+**Live website:** [https://thnayem.github.io/](https://thnayem.github.io/)  
+**Source repository:** [thnayem.github.io](https://github.com/thnayem/thnayem.github.io)
+
+A responsive personal website presenting professional experience, IT infrastructure and network operations capabilities, selected portfolios, credentials, and an online CV. Built with HTML, CSS, and JavaScript and published through GitHub Pages. Includes search metadata, structured data, mobile navigation, and print-friendly styling. This is a personal web project, not a claim that application or web development is the owner's primary professional specialization.
+
 #### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
 
 **Project website:** [https://cocolamotors.com](https://cocolamotors.com)
