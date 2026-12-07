@@ -1,41 +1,40 @@
-# Website Deployment Case Study: Cocola Food Products
+# Cocola Food Products — Website Deployment & Hosting Configuration
 
-**Live website:** https://cocolafood.com  
-**Isolated test path:** https://cocolafood.com/testnew/  
-**Deployment target:** public_html/testnew/
+**Production website:** https://cocolafood.com/  
+**Separate test deployment:** https://cocolafood.com/testnew/
 
 ## Project overview
 
-Deployment of an existing Cocola Food Products website package to an isolated /testnew/ directory on the live hosting account. The production domain root was kept separate from the test deployment.
+This case study documents deployment and hosting-side configuration for an existing/supplied website package under the isolated `/testnew/` path.
 
-The original website design and supplied website files were not created by me. My contribution focused on deployment, Apache configuration, asset delivery, permissions, and live-server troubleshooting.
+The production website root at `https://cocolafood.com/` was kept separate. My contribution to this case study does not include the original website design or development. I worked with the supplied website files and handled the hosting configuration and troubleshooting needed for the test deployment.
 
 ## Work performed
 
-- Deployed the supplied website files under public_html/testnew/.
-- Configured and troubleshot the staging directory's Apache .htaccess.
-- Corrected media, image, font, script, and other static asset paths/links where required.
-- Checked internal navigation and clean-URL behavior within the test path.
-- Set appropriate directory and file permissions for shared hosting.
+- Deployed the supplied website files to the `/testnew/` directory.
 - Kept the test deployment separate from the production website root.
-- Troubleshot access and asset-loading issues on the live hosting environment.
+- Reviewed and adjusted Apache `.htaccess` rules for the subdirectory deployment.
+- Corrected media and static asset paths where required.
+- Checked file and directory permissions.
+- Troubleshot access issues, including HTTP 403 responses.
+- Verified that page content, images, and other assets loaded from the test path.
 
-## Deployment boundary
+## Deployment details
 
-Only the contents intended for this project should be placed in public_html/testnew/. Do not extract the package into public_html/ or replace the domain-root website or root .htaccess as part of this deployment.
+| Area | Scope |
+|---|---|
+| Website implementation | Existing/supplied files |
+| Original design and development | Not claimed |
+| Deployment target | `/testnew/` |
+| Hosting management | cPanel |
+| Web server configuration | Apache `.htaccess` |
+| Asset handling | Media and static asset path corrections |
+| Access control | File and directory permission checks |
 
-## Validation considerations
+## Important production boundary
 
-After deployment, verify the test URL, direct index.html access, internal navigation, images, fonts, scripts, clean URLs, and file permissions. Staging configuration should remain isolated from production configuration.
+The `/testnew/` path is a separate test deployment. Changes to its files and configuration should not unintentionally overwrite or redirect the production website root. Confirm the target directory and backup relevant files before changing rewrite rules or permissions.
 
-## Scope clarification
+## Security
 
-This case study documents website deployment and hosting operations. It does not claim original website design, UI/UX design, frontend development, backend development, or ownership of the supplied website content and media.
-
-## Deployment notes
-
-See [DEPLOYMENT.md](DEPLOYMENT.md) for the cPanel upload layout, permissions, and troubleshooting checklist.
-
-## Security and reuse
-
-Do not commit hosting credentials, passwords, access tokens, private keys, customer data, production backups, or unpublished business information. Brand names, logos, website content, and media remain subject to their respective rights and permissions.
+Do not publish cPanel credentials, registrar access, DNS account details, private keys, customer data, backups, or other confidential production information.
