@@ -1,69 +1,69 @@
 # Project Case Study: Cocola Motor Works
 
-**Project website:** [https://cocolamotors.com](https://cocolamotors.com)
+**Project website:** [https://cocolamotors.com](https://cocolamotors.com)  
+**Isolated test path:** [https://cocolamotors.com/cmw/](https://cocolamotors.com/cmw/)
 
 ## Overview
 
-A website project for Cocola Motor Works, represented in this repository by a static landing page built with HTML5 and custom CSS. This project folder contains the page source, locally hosted video banner, deployment example, and practical design, testing, release, and maintenance documentation.
+A static website project exploring brand presentation, responsive frontend implementation, media handling, and Apache/cPanel deployment. The project deliberately keeps the original Coming Soon page separate from a newer, richer production-oriented homepage draft.
 
-## Project scope
+## Two separately maintained versions
 
-- Present a branded landing page and introductory content.
-- Use a full-width video banner as the main visual element.
-- Apply a consistent color palette and typography.
-- Keep the implementation lightweight and static.
-- Prepare deployment guidance for Apache / cPanel-compatible hosting.
+### A. Existing Coming Soon page
 
-## Implementation
+The existing implementation remains in the project root:
 
-| Area | Implementation |
-|---|---|
-| Markup | HTML5 |
-| Styling | Custom CSS |
-| Layout | Responsive CSS and fluid sizing |
-| Media | Local MP4 video asset |
-| Typography | Web fonts with system fallbacks |
-| Hosting target | Apache-compatible static hosting |
-| Runtime dependencies | No frontend framework or backend service |
+- [Coming Soon source](index.html)
+- [Existing video banner](assets/videos/motors-banner.mp4)
+- [Apache example](deployment/apache-rewrite-rules.example)
 
-## Project files
+This version is retained as the legacy/Coming Soon implementation. Do not overwrite it when working on the newer draft.
 
-- [Website source](index.html)
-- [Video banner](assets/videos/motors-banner.mp4)
-- [Apache configuration example](deployment/apache-rewrite-rules.example)
-- [Deployment guide](documentation/deployment-guide.md)
+### B. Production-oriented homepage draft
+
+The newer homepage source is maintained separately:
+
+- [Production draft README](production-draft/README.md)
+- [Production draft HTML](production-draft/index.html)
+
+It includes sticky navigation, a responsive mobile menu, brand video banner, hero presentation, Keren scooter lineup (Lemon, SRT5, Stardust, SRT7), commercial/compact EV cards (Lujia GTS, Jinpeng Lingbox, Sunlong U8), and showroom contact CTA.
+
+The source expects a `media/` directory containing brand, corporate and model assets. See [asset manifest](documentation/asset-manifest.md). The text source was captured, but the binary production media folder was not available in the repository snapshot used to prepare this update. Do not assume those media files are committed.
+
+## Project documentation
+
+- [Project history and version separation](documentation/project-history.md)
 - [Design and development notes](documentation/design-and-development.md)
+- [Hosting setup and troubleshooting record](documentation/hosting-incident-and-resolution.md)
+- [Asset manifest](documentation/asset-manifest.md)
+- [Deployment guide](documentation/deployment-guide.md)
 - [Implementation and operations demo](documentation/implementation-and-operations-demo.md)
 - [Responsive testing checklist](documentation/responsive-testing-checklist.md)
 - [Website launch checklist](documentation/website-launch-checklist.md)
 - [Website maintenance guide](documentation/website-maintenance.md)
 
-## Delivery approach
+## Technology
 
-1. Review the page scope and approved brand materials.
-2. Build the HTML structure and visual styling.
-3. Add the banner media using a relative asset path.
-4. Prepare hosting and Apache notes.
-5. Document browser checks, release validation, rollback, and handover.
+HTML5, CSS3, responsive CSS, vanilla JavaScript for the mobile navigation toggle, locally hosted MP4 media, Apache-compatible static hosting and cPanel File Manager.
+
+## Hosting and change-control notes
+
+The newer page was tested in an isolated `public_html/cmw/` directory at `/cmw/`. The existing website root and its root `.htaccess` were intentionally kept separate. Review [hosting incident and resolution](documentation/hosting-incident-and-resolution.md) before changing rewrite rules or permissions.
+
+## Validation and release status
+
+The production-oriented source is a static single-page draft, not evidence of a completed multi-page CMS or backend. Verify the media assets, product specifications, showroom details, rights, responsive behavior, accessibility, performance, HTTPS, and all links before a production release. The earlier nine-page exploration is recorded as project history only and is not represented as a validated deliverable.
 
 ## Local preview
 
-No build step or package installation is required. From this project directory, run:
+For the existing root page:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in a browser. The page references the video through a project-relative path, so keep the `assets/` directory alongside `index.html`.
+For the newer draft, run the same command from `production-draft/`. Its media references resolve only when the required `media/` directory is present beside the HTML file.
 
-## Validation points
+## Security and publication
 
-Check mobile, tablet, and desktop widths. Verify media loading, relative paths, HTTPS behavior, page metadata, keyboard focus, and browser console/network errors. Use the [responsive testing checklist](documentation/responsive-testing-checklist.md).
-
-## Limitations
-
-This repository demonstrates a static landing page and its delivery documentation. It does not demonstrate a CMS, backend, database, online store, user authentication, analytics, or an automated CI/CD pipeline. No performance or business-impact metrics are claimed here.
-
-## Publication and reuse
-
-The project name, brand elements, and video asset are included subject to the applicable permission and rights. Public visibility does not grant third parties permission to reuse brand assets or media. No open-source license is granted by this case study.
+Never commit hosting credentials, passwords, access tokens, private keys, control-panel exports, customer data, internal network details, or unpublished business information. Public visibility does not grant reuse rights to brand names, logos, product imagery, or video. No open-source license is granted by this case study.
