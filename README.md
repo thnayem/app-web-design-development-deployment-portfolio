@@ -1,8 +1,8 @@
-# Website Deployment & Hosting Operations Portfolio
+# Web Design, Development, Deployment & Hosting Portfolio
 
-A collection of selected website deployment, hosting configuration, asset-path correction, and live-server troubleshooting work.
+A collection of personal web projects and practical website delivery work, covering website design and development, domain and DNS configuration, hosting setup, deployment, and live-server operations.
 
-**Scope clarification:** The Cocola Motor Works and Cocola Food Products websites were existing website files. My contribution was deploying those files to live hosting environments and handling server-side configuration, URL routing, media/asset paths, permissions, and related deployment troubleshooting. I am not claiming the original website design, UI/UX, or frontend/backend development as my work.
+**Project scope clarification:** My Cocola Motor Works work has two distinct parts. I designed, developed, and deployed the current live website at the domain root, including domain, DNS, hosting, and cPanel setup and configuration. Separately, the isolated `/cmw/` preview is an existing/supplied website implementation that I deployed and configured; I do not claim its original design or development. For Cocola Food Products, my contribution was deployment and hosting-side configuration of supplied website files, not the original website design or development.
 
 ## Projects
 
@@ -15,21 +15,23 @@ A collection of selected website deployment, hosting configuration, asset-path c
 
 My personal website and online CV, published through GitHub Pages.
 
-### Website Deployment & Hosting Operations
+### Website Design, Development & End-to-End Delivery
 
 #### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
 
 **Live website:** https://cocolamotors.com  
-**Isolated deployment path:** https://cocolamotors.com/cmw/
+**Separate preview path:** https://cocolamotors.com/cmw/
 
-Deployment and hosting-side configuration of existing website files in an isolated /cmw/ directory. Work included Apache .htaccess handling, media and asset path corrections, URL routing, redirects, and cPanel hosting troubleshooting.
+Independently handled the current live website from planning and design through frontend development and production deployment. The work also covered domain setup and management, DNS configuration, hosting and cPanel setup, website file and directory configuration, HTTPS, and live-site troubleshooting. The `/cmw/` preview is documented separately and represents deployment/configuration work only, not original design or development.
+
+### Website Deployment & Hosting Operations
 
 #### [Cocola Food Products](projects/cocola-food-products/README.md)
 
 **Live website:** https://cocolafood.com  
 **Isolated test path:** https://cocolafood.com/testnew/
 
-Deployment of an existing website package to the isolated /testnew/ path without replacing the production website root. Work included .htaccess configuration, media and asset-link corrections, file/folder permissions, and live-hosting troubleshooting.
+Deployment of an existing website package to the isolated `/testnew/` path without replacing the production website root. Work included `.htaccess` configuration, media and asset-link corrections, file/folder permissions, and live-hosting troubleshooting. Original website design and development are not claimed.
 
 ## Repository structure
 
@@ -55,12 +57,12 @@ Deployment of an existing website package to the isolated /testnew/ path without
 
 Do not publish passwords, access tokens, private keys, hosting credentials, customer records, private server addresses, internal network configurations, production backups, or unpublished business information.
 
-The security policy JSON in .github/ is documentation only. It does not automatically configure GitHub permissions, branch protection, rulesets, or account security.
+The security policy JSON in `.github/` is documentation only. It does not automatically configure GitHub permissions, branch protection, rulesets, or account security.
 
 ## Ownership and reuse
 
-Project names, brand elements, website content, and supplied media remain subject to their respective rights and permissions. Deployment work does not imply ownership or authorship of the original website design, code, or content. Do not assume project-specific materials are licensed for reuse.
+Project names, brand elements, website content, and supplied media remain subject to their respective rights and permissions. Describe authorship only for the design, code, configuration, and content actually created or managed by the repository owner. Do not assume project-specific materials are licensed for reuse.
 
 ## Authorship and AI assistance
 
-The repository owner is responsible for the deployment activities and technical work represented here. AI assistance has been used in a limited editorial role to improve wording and organize documentation. Claims are limited to the work actually performed and documented.
+The repository owner is responsible for the project context, implementation decisions, technical work, and validation represented here. AI assistance has been used in a limited editorial role to improve wording and organize documentation. Claims are limited to the work actually performed and documented.
