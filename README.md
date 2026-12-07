@@ -28,10 +28,10 @@ A static website case study documenting two separately maintained versions: the 
 
 **Technology:** HTML5, CSS3, vanilla JavaScript, responsive layout, locally hosted video and images, Apache, cPanel-compatible hosting.
 
-#### [Cocola Food Products Ltd. — testnew staging website](projects/cocola-food-testnew/README.md)
+#### [Cocola Food Products](projects/cocola-food-testnew/README.md)
 
-**Staging URL:** https://cocolafood.com/testnew/  
-**Production domain:** https://cocolafood.com/
+**Project website:** [https://cocolafood.com](https://cocolafood.com)  
+**Isolated test path:** [https://cocolafood.com/testnew/](https://cocolafood.com/testnew/)
 
 A separately staged static website copy with deployment documentation, local asset structure, Apache configuration, and cPanel hosting guidance. The staging copy is isolated under `/testnew/`; the production root is intended to remain unchanged. The full deployment archive is maintained separately and is not included in this repository commit.
 
