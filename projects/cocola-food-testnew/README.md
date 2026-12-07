@@ -1,7 +1,7 @@
-# Cocola Food Products Ltd. — Website Staging Project
+# Cocola Food Products
 
-**Staging URL:** https://cocolafood.com/testnew/  
-**Production domain:** https://cocolafood.com/  
+**Project website:** [https://cocolafood.com](https://cocolafood.com)  
+**Isolated test path:** [https://cocolafood.com/testnew/](https://cocolafood.com/testnew/)  
 **Deployment target:** `public_html/testnew/`
 
 ## Project overview
