@@ -28,7 +28,7 @@ A static website case study documenting two separately maintained versions: the 
 
 **Technology:** HTML5, CSS3, vanilla JavaScript, responsive layout, locally hosted video and images, Apache, cPanel-compatible hosting.
 
-#### [Cocola Food Products](projects/cocola-food-testnew/README.md)
+#### [Cocola Food Products](projects/cocola-food-products/README.md)
 
 **Project website:** [https://cocolafood.com](https://cocolafood.com)  
 **Isolated test path:** [https://cocolafood.com/testnew/](https://cocolafood.com/testnew/)
@@ -42,15 +42,18 @@ A separately staged static website copy with deployment documentation, local ass
 ├── projects/
 │   ├── personal-portfolio-website/
 │   │   └── README.md
-│   └── cocola-motor-works/
-│       ├── index.html
-│       ├── assets/videos/
-│       ├── production-draft/
-│       │   ├── index.html
-│       │   └── README.md
-│       ├── deployment/
-│       ├── documentation/
-│       └── README.md
+│   ├── cocola-motor-works/
+│   │   ├── index.html
+│   │   ├── assets/videos/
+│   │   ├── production-draft/
+│   │   │   ├── index.html
+│   │   │   └── README.md
+│   │   ├── deployment/
+│   │   ├── documentation/
+│   │   └── README.md
+│   └── cocola-food-products/
+│       ├── README.md
+│       └── DEPLOYMENT.md
 ├── .github/
 │   └── repository-security-policy.json
 ├── .gitignore
