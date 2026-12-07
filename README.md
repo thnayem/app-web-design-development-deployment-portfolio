@@ -1,39 +1,35 @@
-# Application & Web Design, Development and Deployment Portfolio
+# Website Deployment & Hosting Operations Portfolio
 
-A collection of personal-interest projects covering application development, website design, frontend and backend implementation, deployment, hosting, and maintenance.
+A collection of selected website deployment, hosting configuration, asset-path correction, and live-server troubleshooting work.
 
-**A note about this portfolio:** I work on these projects out of personal interest and as a hobby in my spare time. Application and web development are not my core professional expertise or primary career specialization. I share selected experiments and projects here to explore ideas, learn, and document what I build.
+**Scope clarification:** The Cocola Motor Works and Cocola Food Products websites were existing website files. My contribution was deploying those files to live hosting environments and handling server-side configuration, URL routing, media/asset paths, permissions, and related deployment troubleshooting. I am not claiming the original website design, UI/UX, or frontend/backend development as my work.
 
 ## Projects
 
-### Personal Application Projects
-
-Application development projects and small software experiments will be documented here as they are added. These are personal learning and hobby projects, not a representation of my primary professional role.
-
-### Personal Web Projects
+### Personal Web Project
 
 #### [Personal Portfolio Website & Online CV](projects/personal-portfolio-website/README.md)
 
 **Live website:** https://thnayem.github.io/  
 **Source repository:** https://github.com/thnayem/thnayem.github.io
 
-A responsive executive-style personal website featuring a professional portrait, online CV, experience, IT infrastructure and network operations capabilities, selected portfolios, credentials, and contact section. Built with HTML5, CSS3, JavaScript, and JSON-LD; published through GitHub Pages with SEO metadata, Open Graph preview metadata, mobile navigation, and print-friendly styling.
+My personal website and online CV, published through GitHub Pages.
+
+### Website Deployment & Hosting Operations
 
 #### [Cocola Motor Works — cocolamotors.com](projects/cocola-motor-works/README.md)
 
-**Project website:** https://cocolamotors.com  
-**Isolated draft preview:** https://cocolamotors.com/cmw/
+**Live website:** https://cocolamotors.com  
+**Isolated deployment path:** https://cocolamotors.com/cmw/
 
-A static website case study documenting two separately maintained versions: the original Coming Soon page and a newer production-oriented homepage draft. Includes source, media path manifest, responsive design notes, Apache/cPanel deployment guidance, hosting troubleshooting, version history, and release checklists.
-
-**Technology:** HTML5, CSS3, vanilla JavaScript, responsive layout, locally hosted video and images, Apache, cPanel-compatible hosting.
+Deployment and hosting-side configuration of existing website files in an isolated /cmw/ directory. Work included Apache .htaccess handling, media and asset path corrections, URL routing, redirects, and cPanel hosting troubleshooting.
 
 #### [Cocola Food Products](projects/cocola-food-products/README.md)
 
-**Project website:** [https://cocolafood.com](https://cocolafood.com)  
-**Isolated test path:** [https://cocolafood.com/testnew/](https://cocolafood.com/testnew/)
+**Live website:** https://cocolafood.com  
+**Isolated test path:** https://cocolafood.com/testnew/
 
-A separately staged static website copy with deployment documentation, local asset structure, Apache configuration, and cPanel hosting guidance. The staging copy is isolated under `/testnew/`; the production root is intended to remain unchanged. The full deployment archive is maintained separately and is not included in this repository commit.
+Deployment of an existing website package to the isolated /testnew/ path without replacing the production website root. Work included .htaccess configuration, media and asset-link corrections, file/folder permissions, and live-hosting troubleshooting.
 
 ## Repository structure
 
@@ -43,11 +39,6 @@ A separately staged static website copy with deployment documentation, local ass
 │   ├── personal-portfolio-website/
 │   │   └── README.md
 │   ├── cocola-motor-works/
-│   │   ├── index.html
-│   │   ├── assets/videos/
-│   │   ├── production-draft/
-│   │   │   ├── index.html
-│   │   │   └── README.md
 │   │   ├── deployment/
 │   │   ├── documentation/
 │   │   └── README.md
@@ -64,12 +55,12 @@ A separately staged static website copy with deployment documentation, local ass
 
 Do not publish passwords, access tokens, private keys, hosting credentials, customer records, private server addresses, internal network configurations, production backups, or unpublished business information.
 
-The security policy JSON in `.github/` is documentation only. It does not automatically configure GitHub permissions, branch protection, rulesets, or account security.
+The security policy JSON in .github/ is documentation only. It does not automatically configure GitHub permissions, branch protection, rulesets, or account security.
 
 ## Ownership and reuse
 
-Project names, brand elements, and supplied media remain subject to their respective rights and permissions. Unless a separate license is explicitly provided by the rights holder, do not assume project-specific materials are licensed for reuse. Contact the repository owner before reusing them.
+Project names, brand elements, website content, and supplied media remain subject to their respective rights and permissions. Deployment work does not imply ownership or authorship of the original website design, code, or content. Do not assume project-specific materials are licensed for reuse.
 
 ## Authorship and AI assistance
 
-The repository owner is responsible for the project context, implementation decisions, technical work, and validation represented here. AI assistance has been used in a limited editorial role to improve wording and organize documentation. It is not a substitute for implementation, testing, or professional responsibility. Claims are limited to what the repository can demonstrate.
+The repository owner is responsible for the deployment activities and technical work represented here. AI assistance has been used in a limited editorial role to improve wording and organize documentation. Claims are limited to the work actually performed and documented.
