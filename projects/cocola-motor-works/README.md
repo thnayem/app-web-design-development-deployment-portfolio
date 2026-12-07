@@ -1,35 +1,52 @@
-# Website Deployment Case Study: Cocola Motor Works
+# Cocola Motor Works — Website Design, Development & Deployment
 
 **Live website:** https://cocolamotors.com  
-**Isolated deployment path:** https://cocolamotors.com/cmw/
+**Separate preview path:** https://cocolamotors.com/cmw/
 
 ## Project overview
 
-Deployment and hosting-side configuration of existing Cocola Motor Works website files in an isolated /cmw/ directory on the live hosting account.
+I independently planned, designed, developed, and deployed the current live Cocola Motor Works website at the domain root. My responsibility covered end-to-end website delivery, including the domain, DNS, hosting, and cPanel configuration required to make the website available online.
 
-The original website design and website files were not created by me. My contribution focused on getting the supplied files deployed and resolving hosting, routing, and asset-delivery issues.
+This is distinct from the isolated `/cmw/` preview path. That preview was deployed and configured using an existing/supplied website implementation; I do not claim its original design or development.
 
-## Work performed
+## Live website — work performed
 
-- Deployed the supplied website files to the isolated public_html/cmw/ directory.
-- Handled Apache .htaccess configuration and rewrite-rule troubleshooting.
-- Corrected media, image, video, and other static asset paths/links where required.
-- Configured URL routing and redirect behavior for the deployed path.
-- Troubleshot cPanel hosting, file access, and asset-loading issues.
-- Kept the existing domain-root website separate from the /cmw/ deployment.
+### Planning, design & development
 
-## Deployment boundary
+- Planned the website structure and page presentation.
+- Designed the website layout and visual presentation.
+- Developed the website frontend and implemented page structure, styling, and interactive behavior.
+- Integrated and organized website images, video, and other static assets.
+- Prepared the website files and directory structure for production hosting.
 
-The deployment was maintained under /cmw/. The domain-root website and its root-level configuration were kept separate to reduce the risk of affecting the existing live site.
+### Domain, DNS & hosting
 
-## Scope clarification
+- Handled domain setup and configuration for the website.
+- Configured DNS records and hostname resolution as required for hosting.
+- Arranged and configured the hosting environment and cPanel settings.
+- Mapped the website to the intended hosting document root.
+- Configured HTTPS and checked website access over the live domain.
 
-This case study represents website deployment and live-hosting operations only. It does not claim original website design, UI/UX design, frontend development, backend development, or ownership of the supplied website content and media.
+### Deployment & live operations
 
-## Operational considerations
+- Deployed the website files to the production hosting environment.
+- Configured Apache `.htaccess`, URL behavior, and redirects where required.
+- Managed media and asset paths to ensure files load correctly from the live site.
+- Configured file and directory permissions and resolved hosting-side issues.
+- Performed live-site checks and troubleshooting after deployment.
 
-Before changing rewrite rules or permissions, review the relevant hosting configuration and confirm the target directory. Validate the page, media assets, internal links, redirects, and mobile rendering after each deployment change.
+## Separate `/cmw/` preview
 
-## Security and reuse
+The `/cmw/` path is a separate preview deployment. My work on this path was limited to deploying and configuring the existing/supplied website files, including `.htaccess`, media/asset paths, URL behavior, and cPanel hosting troubleshooting. The original design and development of that preview implementation are not represented as my work.
 
-Never commit hosting credentials, passwords, access tokens, private keys, control-panel exports, customer data, internal network details, or unpublished business information. Public visibility does not grant reuse rights to brand names, logos, product imagery, or video. No open-source license is granted by this case study.
+## Technology and platform
+
+HTML5, CSS3, JavaScript, responsive frontend implementation, static media assets, domain/DNS configuration, cPanel hosting, Apache, `.htaccess`, HTTPS, and live website operations.
+
+## Scope and authorship
+
+The current live website at `https://cocolamotors.com/` is the part of this case study for which I claim the design, development, and end-to-end deployment work described above. The separate `/cmw/` preview is deployment/configuration only. Brand identity, business information, product details, and supplied media remain subject to their respective owners' rights and approvals.
+
+## Security and operational practices
+
+Hosting credentials, registrar access, DNS account details, private keys, customer data, and internal configuration must never be published in this repository. Keep backups before production changes, validate DNS and HTTPS behavior, and retain a rollback path for significant releases.
