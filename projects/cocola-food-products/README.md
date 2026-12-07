@@ -1,36 +1,41 @@
-# Cocola Food Products
+# Website Deployment Case Study: Cocola Food Products
 
-**Project website:** [https://cocolafood.com](https://cocolafood.com)  
-**Isolated test path:** [https://cocolafood.com/testnew/](https://cocolafood.com/testnew/)  
-**Deployment target:** `public_html/testnew/`
+**Live website:** https://cocolafood.com  
+**Isolated test path:** https://cocolafood.com/testnew/  
+**Deployment target:** public_html/testnew/
 
 ## Project overview
 
-A separate static website staging copy prepared from the supplied `cfpl.rar` website archive. The staging path is isolated under `/testnew/`; the production domain root is intended to remain unchanged.
+Deployment of an existing Cocola Food Products website package to an isolated /testnew/ directory on the live hosting account. The production domain root was kept separate from the test deployment.
 
-The prepared deployment snapshot contains 908 files, including 406 HTML pages and 500+ image/font/script assets. The package includes an isolated `.htaccess`, a staging sitemap, and deployment notes.
+The original website design and supplied website files were not created by me. My contribution focused on deployment, Apache configuration, asset delivery, permissions, and live-server troubleshooting.
 
-## Technical scope
+## Work performed
 
-- Static HTML pages for the home, company, product catalogue, product detail, career, and contact sections
-- Local image, font, and JavaScript assets
-- Relative internal navigation and asset references
-- Apache clean-URL handling scoped to `/testnew/`
-- Standard shared-hosting permissions: directories `0755`, files/assets `0644`
-- Staging pages marked `noindex, nofollow` to avoid duplicate indexing while testing
+- Deployed the supplied website files under public_html/testnew/.
+- Configured and troubleshot the staging directory's Apache .htaccess.
+- Corrected media, image, font, script, and other static asset paths/links where required.
+- Checked internal navigation and clean-URL behavior within the test path.
+- Set appropriate directory and file permissions for shared hosting.
+- Kept the test deployment separate from the production website root.
+- Troubleshot access and asset-loading issues on the live hosting environment.
 
 ## Deployment boundary
 
-Only the contents of this project should be uploaded into `public_html/testnew/`. Do not extract it into `public_html/` and do not replace the domain-root `.htaccess` or production homepage.
+Only the contents intended for this project should be placed in public_html/testnew/. Do not extract the package into public_html/ or replace the domain-root website or root .htaccess as part of this deployment.
 
-## Validation status
+## Validation considerations
 
-The local deployment package was checked for ZIP integrity and local asset-reference consistency. This does **not** confirm that the live cPanel deployment is working. The live staging URL and its `index.html` endpoint still require server-side verification, including document-root mapping, Apache rewrite behavior, and permissions.
+After deployment, verify the test URL, direct index.html access, internal navigation, images, fonts, scripts, clean URLs, and file permissions. Staging configuration should remain isolated from production configuration.
 
-## Important limitation
+## Scope clarification
 
-This repository entry documents the project and its deployment configuration. The complete 908-file, approximately 90 MB extracted website source tree is not included in this Git commit; the prepared deployment ZIP is maintained separately. Do not treat this documentation commit as a complete source-code backup.
+This case study documents website deployment and hosting operations. It does not claim original website design, UI/UX design, frontend development, backend development, or ownership of the supplied website content and media.
 
 ## Deployment notes
 
 See [DEPLOYMENT.md](DEPLOYMENT.md) for the cPanel upload layout, permissions, and troubleshooting checklist.
+
+## Security and reuse
+
+Do not commit hosting credentials, passwords, access tokens, private keys, customer data, production backups, or unpublished business information. Brand names, logos, website content, and media remain subject to their respective rights and permissions.
