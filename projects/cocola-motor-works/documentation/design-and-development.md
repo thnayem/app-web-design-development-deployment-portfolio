@@ -1,58 +1,39 @@
-# Website Design and Frontend Development
+# Cocola Motor Works — Live Website Design & Frontend Development
 
-## Project implementation
+## Scope
 
-The featured page is a lightweight static website implemented with HTML5 and CSS3. It does not require a frontend framework, package manager, build pipeline, or application server for its current scope.
+This document describes the design and frontend development work for the current live website at `https://cocolamotors.com/`. The live website's planning, visual design, frontend implementation, and integration of its website assets were handled by me.
 
-## Page structure
+The separate `/cmw/` preview path is not covered by this authorship claim. That path was deployed and configured using an existing/supplied implementation.
 
-The page is organized into clear visual sections:
-- Document metadata and typography setup
-- Full-width video banner
-- Brand accent strip
-- Introductory content and supporting sections
-- Responsive layout rules
-- Footer and supporting information
+## Planning and page structure
 
-## HTML practices
+The live website was planned around the business's web presence and the information visitors need. The page structure, content presentation, visual hierarchy, and responsive behavior were implemented as part of the website build.
 
-- Use a meaningful document title and page description.
-- Keep the document language and character encoding explicit.
-- Use semantic elements where they clarify the page structure.
-- Maintain a logical heading hierarchy.
-- Provide accessible names or alternatives for meaningful media.
-- Use descriptive link text instead of generic labels.
+## Design and frontend implementation
 
-## CSS and responsive layout
+- Created the page layout and visual presentation.
+- Implemented the website structure using HTML.
+- Developed the styling and responsive behavior using CSS.
+- Added client-side interactions using JavaScript where needed.
+- Integrated and organized image, video, and other static assets.
+- Checked navigation, content layout, and rendering across desktop and mobile viewports.
 
-- Keep repeated colors and design tokens in CSS custom properties.
-- Prefer fluid sizing and flexible containers over fixed-width layouts.
-- Use media queries for layout changes at narrower viewports.
-- Check text wrapping, spacing, and media dimensions on small screens.
-- Avoid horizontal scrolling at common mobile widths.
-- Keep focus indicators visible for keyboard users.
+## Domain, hosting and production delivery
 
-## Media handling
+The live website delivery also involved domain configuration, DNS setup, hosting and cPanel configuration, production file deployment, Apache configuration, HTTPS validation, and live-site troubleshooting. See the project README for the overall delivery scope.
 
-The banner video is stored locally in the repository and referenced through a relative path. For production use:
-- Confirm that the rights holder has approved the media for publication.
-- Compress media to a suitable size and encoding.
-- Provide a fallback or poster image where appropriate.
-- Respect reduced-motion preferences and avoid forcing motion where it is not needed.
-- Test muted autoplay behavior across browsers; autoplay policies vary.
-- Consider bandwidth and mobile data use.
+## Quality checks
 
-## Performance and accessibility review
-
-Before release, check:
-- Total page and media transfer size.
-- Image/video dimensions and compression.
-- Font loading and external third-party dependencies.
-- Contrast and readable font sizes.
-- Keyboard navigation and visible focus.
-- Video controls or an appropriate fallback.
-- Page behavior when external font services are unavailable.
+Before and after release, review:
+- Page layout and content hierarchy.
+- Responsive behavior at common mobile and desktop widths.
+- Navigation and internal links.
+- Image, video, font, and other asset loading.
+- HTTPS behavior and mixed-content warnings.
+- URL routing, redirects, and server response behavior.
+- Basic accessibility, readable typography, and keyboard focus.
 
 ## Scope limitations
 
-This project is a static landing page. It does not demonstrate a content management system, user authentication, payment processing, database integration, analytics implementation, or an automated deployment pipeline. Those features should not be inferred from the current source.
+Do not infer a CMS, authentication system, payment processing, database integration, analytics platform, or automated deployment pipeline unless those components are separately implemented and documented.
