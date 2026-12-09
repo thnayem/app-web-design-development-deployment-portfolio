@@ -4,9 +4,9 @@ import base64, binascii, re, sys
 from html.parser import HTMLParser
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "signature.html"
-PREVIEW = ROOT / "docs" / "index.html"
+ROOT = Path(__file__).resolve().parents[2]
+SOURCE = ROOT / "projects" / "email-signature" / "signature.html"
+PREVIEW = ROOT / "docs" / "projects" / "email-signature" / "index.html"
 REQUIRED = ["Md. Tanvir Hossain", "IT Infrastructure &amp; Operations",
 "Network &amp; Systems Administration", "Best regards,", "Always Learning",
 "https://wa.me/mthnayem", "https://thnayem.github.io/",
