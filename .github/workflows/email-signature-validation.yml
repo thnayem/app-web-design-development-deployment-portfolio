@@ -1,0 +1,27 @@
+name: Email Signature Validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/email-signature/**"
+      - "docs/projects/email-signature/**"
+  pull_request:
+    paths:
+      - "projects/email-signature/**"
+      - "docs/projects/email-signature/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate signature source and preview
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate HTML, embedded image and links
+        run: python projects/email-signature/scripts/validate_signature.py
