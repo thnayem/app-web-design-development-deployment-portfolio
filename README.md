@@ -33,6 +33,14 @@ Independently handled the current live website from planning and design through 
 
 Deployment of an existing website package to the isolated `/testnew/` path without replacing the production website root. Work included `.htaccess` configuration, media and asset-link corrections, file/folder permissions, and live-hosting troubleshooting. Original website design and development are not claimed.
 
+### Professional Email Signature
+
+#### [HTML Email Signature — Md. Tanvir Hossain](projects/email-signature/README.md)
+
+**Live preview:** https://thnayem.github.io/app-web-design-development-deployment-portfolio/projects/email-signature/
+
+A responsive, table-based corporate email signature with an embedded 72 × 72 px JPEG portrait, navy/blue styling, contact links, Outlook setup instructions, implementation notes, troubleshooting guidance, and deployment verification documentation. Includes automated static validation for HTML structure, embedded image integrity, required links, spacing, and source/preview parity.
+
 ## Repository structure
 
 ```text
@@ -43,6 +51,11 @@ Deployment of an existing website package to the isolated `/testnew/` path witho
 │   ├── cocola-motor-works/
 │   │   ├── deployment/
 │   │   ├── documentation/
+│   │   └── README.md
+│   ├── email-signature/
+│   │   ├── docs/
+│   │   ├── scripts/
+│   │   ├── signature.html
 │   │   └── README.md
 │   └── cocola-food-products/
 │       ├── README.md
