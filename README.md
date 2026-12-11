@@ -1,4 +1,8 @@
-# Web Design, Development, Deployment & Hosting Portfolio
+# Web Projects, Website Deployment & Hosting Portfolio | Tanvir Nayem
+
+**Tanvir Nayem (Md. Tanvir Hossain)** · GitHub: `thnayem` · Bangladesh
+
+This repository documents selected personal web projects and practical website delivery work by Tanvir Nayem, an IT Infrastructure & Operations professional. It covers website design and development where personally performed, domain and DNS configuration, hosting setup, deployment, and live-server operations. Web development is a personal-interest and supporting technical area, not my core professional specialization.
 
 A collection of personal web projects and practical website delivery work, covering website design and development, domain and DNS configuration, hosting setup, deployment, and live-server operations.
 
