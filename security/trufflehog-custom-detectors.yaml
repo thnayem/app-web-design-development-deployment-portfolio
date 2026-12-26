@@ -1,169 +1,118 @@
-# Custom TruffleHog detectors for common network/security device configuration directives.
-# Detection only: no verifier is configured, and candidate values are not sent to vendor APIs.
-# Regexes use Go RE2 syntax. Each regex has one capture group: the candidate secret value.
+# Custom TruffleHog regex detectors for common network/security device config directives.
+# Detection only: no verify/webhook section is configured.
+# Each regex has exactly one capture group, containing only the candidate value.
 
 detectors:
   - name: Cisco-Arista-Enable-Secret
-    keywords:
-      - "enable secret"
+    keywords: ["enable secret"]
     regex:
-      secret: 'enable secret [0-9]+ ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'enable secret [0-9]+ ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: Cisco-Arista-Username-Credential
-    keywords:
-      - "username"
+  - name: Cisco-Arista-Username-Secret
+    keywords: ["username"]
     regex:
-      credential: 'username [^[:space:]]+ (secret|password) [0-9]+ ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'username [^[:space:]]+ secret [0-9]+ ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
+
+  - name: Cisco-Arista-Username-Password
+    keywords: ["username"]
+    regex:
+      value: 'username [^[:space:]]+ password [0-9]+ ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
   - name: Cisco-Arista-SNMP-Community
-    keywords:
-      - "snmp-server community"
+    keywords: ["snmp-server community"]
     regex:
-      community: 'snmp-server community ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'snmp-server community ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx", "public", "private"]
 
-  - name: Cisco-Arista-TACACS-RADIUS-Key
-    keywords:
-      - "tacacs-server key"
-      - "radius-server key"
+  - name: Cisco-Arista-TACACS-Key
+    keywords: ["tacacs-server key"]
     regex:
-      key: '(tacacs-server|radius-server) key [0-9]+ ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'tacacs-server key [0-9]+ ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: Huawei-Local-User-Password
-    keywords:
-      - "local-user"
+  - name: Cisco-Arista-RADIUS-Key
+    keywords: ["radius-server key"]
     regex:
-      password: 'local-user [^[:space:]]+.*password (irreversible-cipher|cipher|simple) ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'radius-server key [0-9]+ ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: Huawei-SNMP-Community
-    keywords:
-      - "snmp-agent community"
+  - name: Huawei-Local-User-Password-Cipher
+    keywords: ["local-user"]
     regex:
-      community: 'snmp-agent community (read|write) ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'local-user [^[:space:]]+.*password cipher ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: Huawei-Authentication-Key
-    keywords:
-      - "authentication-key"
+  - name: Huawei-Local-User-Password-Simple
+    keywords: ["local-user"]
     regex:
-      key: 'authentication-key (cipher|simple) ([^[:space:]#]+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'local-user [^[:space:]]+.*password simple ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: MikroTik-Export-Credentials
-    keywords:
-      - "password="
-      - "secret="
-      - "community="
-      - "private-key="
-      - "api-key="
+  - name: Huawei-SNMP-Community-Read
+    keywords: ["snmp-agent community"]
     regex:
-      credential: '(password|secret|community|private-key|api-key)=["'']?([^[:space:]"'']+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'snmp-agent community read ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx", "public", "private"]
+
+  - name: Huawei-SNMP-Community-Write
+    keywords: ["snmp-agent community"]
+    regex:
+      value: 'snmp-agent community write ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx", "public", "private"]
+
+  - name: Huawei-Authentication-Key-Cipher
+    keywords: ["authentication-key"]
+    regex:
+      value: 'authentication-key cipher ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
+
+  - name: Huawei-Authentication-Key-Simple
+    keywords: ["authentication-key"]
+    regex:
+      value: 'authentication-key simple ([^[:space:]#]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
+
+  - name: MikroTik-Password-Export
+    keywords: ["password="]
+    regex:
+      value: 'password=([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
+
+  - name: MikroTik-Secret-Export
+    keywords: ["secret="]
+    regex:
+      value: 'secret=([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
+
+  - name: MikroTik-SNMP-Community-Export
+    keywords: ["community="]
+    regex:
+      value: 'community=([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx", "public", "private"]
 
   - name: Juniper-Encrypted-Password
-    keywords:
-      - "encrypted-password"
-      - "plain-text-password"
+    keywords: ["encrypted-password"]
     regex:
-      password: '(encrypted-password|plain-text-password) ["'']?([^[:space:]"'']+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'encrypted-password[[:space:]]+([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
   - name: Juniper-Authentication-Key
-    keywords:
-      - "authentication-key"
+    keywords: ["authentication-key"]
     regex:
-      key: 'authentication-key ["'']?([^[:space:]"'']+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'authentication-key[[:space:]]+([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: FortiGate-Password-PSK
-    keywords:
-      - "set password"
-      - "set psksecret"
-      - "set passwd"
+  - name: FortiGate-Set-Password
+    keywords: ["set password"]
     regex:
-      credential: 'set (password|psksecret|passwd) (ENC )?["'']?([^[:space:]"'']+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'set password[[:space:]]+([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
 
-  - name: FortiGate-Community-Secret
-    keywords:
-      - "set community"
-      - "set secret"
+  - name: FortiGate-Set-PSKSecret
+    keywords: ["set psksecret"]
     regex:
-      credential: 'set (community|secret) ["'']?([^[:space:]"'']+)'
-    exclude_words:
-      - redacted
-      - changeme
-      - change_me
-      - placeholder
-      - example
-      - xxxxx
+      value: 'set psksecret[[:space:]]+([^[:space:]]+)'
+    exclude_words: ["redacted", "changeme", "change_me", "placeholder", "example", "xxxxx"]
