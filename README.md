@@ -63,3 +63,12 @@ Do not publish hosting passwords, API keys, private configuration, customer info
 
 ---
 Maintained by [Md. Tanvir Hossain](https://github.com/thnayem).
+
+## Licensing
+
+This repository uses separate licenses by content type:
+
+- **MIT License** ([LICENSE](./LICENSE)): applies to original website source code, scripts, and software code authored by Md. Tanvir Hossain.
+- **CC BY 4.0** ([LICENSE-CC-BY-4.0](./LICENSE-CC-BY-4.0)): applies to original project documentation, tutorials, written explanations, and diagrams authored by Md. Tanvir Hossain. Reuse requires appropriate attribution and an indication of changes.
+
+Copyright © 2026 Md. Tanvir Hossain. Supplied website packages (including the Cocola Food Products deployment example), third-party libraries, fonts, images, trademarks, and other externally owned assets are excluded and remain subject to their respective rights and terms. The licenses apply only to original material that I am authorized to license.
